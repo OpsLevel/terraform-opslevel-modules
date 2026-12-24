@@ -9,6 +9,9 @@ on:
       - 'examples/**'
       - 'modules/**'
 
+permissions:
+  contents: read
+
 jobs:
   lint-terraform-files:
     runs-on: ubuntu-latest
